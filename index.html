@@ -78,6 +78,43 @@
     line-height: 1.75;
     margin-bottom: 18px;
   }
+  .features {
+    margin: 28px auto 4px;
+    text-align: left;
+    background: #2a2a1e;
+    border-top: 1px solid rgba(201,185,122,.12);
+    border-bottom: 1px solid rgba(201,185,122,.12);
+    padding: 20px 24px;
+  }
+  .features-title {
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: .22em;
+    text-transform: uppercase;
+    color: #c9b97a;
+    margin-bottom: 12px;
+    text-align: center;
+  }
+  .features ul { list-style: none; }
+  .features li {
+    position: relative;
+    padding-left: 18px;
+    margin-bottom: 8px;
+    font-size: 15px;
+    font-weight: 300;
+    color: #a09878;
+    line-height: 1.55;
+  }
+  .features li::before {
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 9px;
+    width: 6px;
+    height: 6px;
+    background: #c9b97a;
+    border-radius: 50%;
+  }
   .closing {
     font-family: Georgia, serif;
     font-size: 24px;
@@ -125,10 +162,26 @@
   <div class="wrap">
     <div class="eyebrow">Chapin, South Carolina</div>
     <h1>This site has been shut down.</h1>
-    <p class="sub">Cypress-Glen.com has been taken offline. It was removed due to a lack of resident interest to stay informed about community matters.</p>
-    <p class="sub">This site was built to give residents a way to be heard, stay informed, and access the governing documents and other important community information. It also gave them a way to reach the Cypress Glen Homeowners Association's board and its management company. Every feature the board asked for was built. The board did not adopt the site.</p>
+    <p class="sub">Cypress-Glen.com has been taken offline.</p>
+    <p class="sub">This site was built to give residents a way to be heard, stay informed, and access the governing documents and other important community information. It also gave them a way to reach the Cypress Glen Homeowners Association's board and its management company. Every feature the board asked for was built, along with many more. Despite all of the advanced features listed below, the board did not adopt the site.</p>
+    <div class="features">
+      <div class="features-title">What the site offered</div>
+      <ul>
+        <li>Violation tracking from first notice through cure period, fines, appeals, and resolution, with a full history of every action</li>
+        <li>Architectural request submission and review, handled the same way</li>
+        <li>Board voting with permanent records that can't be edited or deleted</li>
+        <li>A two-way inbox between residents and all board members, with read tracking</li>
+        <li>Letter templates that make it easier and faster for residents to write responses to notices, which they can edit, print, or send to the board in one click</li>
+        <li>Meeting minutes with version history, so edits never erase earlier versions</li>
+        <li>A governing documents library with search across the CC&amp;Rs and bylaws</li>
+        <li>Dues and assessment tracking, with late-payment reports</li>
+        <li>Vendor contract tracking with automatic expiration reminders</li>
+        <li>A resident directory and local resource guide</li>
+        <li>Court-ready reports and USPS delivery tracking on mailed letters</li>
+      </ul>
+    </div>
     <p class="closing">With the site gone, you don't have to be on your own.</p>
-    <p class="group">Neighbors who want a place for free, uninhibited, uncensored discussion are welcome in this Facebook group: <a href="https://www.facebook.com/share/g/1H7REX7SMb/" target="_blank" rel="noopener">Join the open discussion group</a>.</p>
+    <p class="group">Neighbors who still want a place for free, uninhibited, uncensored discussion are welcome in this Facebook group: <a href="https://www.facebook.com/share/g/1H7REX7SMb/" target="_blank" rel="noopener">Join the open discussion group</a>.</p>
     <div class="panel">Cypress-Glen.com was an independent, resident-created website. It was not owned, operated, sponsored, or endorsed by the Cypress Glen Homeowners Association.</div>
   </div>
 </main>
